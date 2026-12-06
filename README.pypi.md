@@ -38,9 +38,7 @@ CrewAI requires Python3.10–3.13. Complete Linux installation, tests and clean-
 
 4. Configure expiration and usage limits only as needed. If **Allowed APIs** is enabled, include both `/openai/images/generations` and `/openai/tasks`.
 
-![Create a separate credential; historical example name](https://raw.githubusercontent.com/AceDataCloud/GPTImageCrewAI/0eea3c3c57067d82680ba54680db29ddce08eb51/assets/tutorial/create-api-key-en.png)
-
-Historical authentic Ace screenshots reused unchanged from SunoDify commit `8d3d03570e73324220f111f7fe343da0792a8071`, retrieved 2026-10-18. The second image's old name `Dify tutorial` is an example only: use `GPT Image CrewAI`. No visible real credential is included; [image sources](https://raw.githubusercontent.com/AceDataCloud/GPTImageCrewAI/0eea3c3c57067d82680ba54680db29ddce08eb51/assets/tutorial/source.json).
+Historical authentic Ace screenshot reused unchanged from SunoDify commit `8d3d03570e73324220f111f7fe343da0792a8071`, retrieved 2026-10-18. No visible real credential is included; [image sources](https://raw.githubusercontent.com/AceDataCloud/GPTImageCrewAI/0eea3c3c57067d82680ba54680db29ddce08eb51/assets/tutorial/source.json).
 
 Set the raw consumer Token in environment variable `ACEDATACLOUD_API_KEY` through secure terminal input or a secret manager. It is not a `platform-...` management Token and must not include `Bearer `, spaces or quotation marks. Never place it in prompts, screenshots, committed `.env` or workflow exports. `api_key=...` may be supplied from secure credential storage and is excluded from serialization.
 
